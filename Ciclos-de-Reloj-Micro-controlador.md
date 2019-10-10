@@ -2,4 +2,4 @@ Un ciclo de micro-controlador es un pulso electromagnético generado por un osci
 El intervalo de tiempo que el péndulo tarda en recorrer esa distancia y regresar a su punto inicial se denomina ciclo.
 ## Arduino
 El sistema de reloj en arduino trabaja con 16 MHZ, por tanto se ejecuta una instrucción en 62,5 nanosegundos (1/16 Mhz), correspondiente a 1 ciclo de máquina. 
-La Placa Arduino/Genuino UNO cuenta con dos relojes de cuarzo de 12 y 16 MHz
+La Placa Arduino/Genuino UNO cuenta con dos relojes de cuarzo de 12 y 16 MHz.
