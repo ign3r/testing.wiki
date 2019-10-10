@@ -1,2 +1,2 @@
 Un led o diodo emisor de luz (LED proviene del inglés light emitting diode) es una fuente de luz constituida por un material semiconductor que consta de dos conectores.
-![Configuración típica de un led](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn-shop.adafruit.com%2F1200x900%2F297-00.jpg&imgrefurl=https%3A%2F%2Fwww.adafruit.com%2Fproduct%2F297&docid=DTxkn40PdQaQqM&tbnid=w0EExiacWHm4YM%3A&vet=10ahUKEwjBt7u02pDlAhXeJ7kGHb49CjoQMwjLASgTMBM..i&w=1200&h=900&bih=632&biw=1242&q=led&ved=0ahUKEwjBt7u02pDlAhXeJ7kGHb49CjoQMwjLASgTMBM&iact=mrc&uact=8)
+![Configuración típica de un led](https://commons.wikimedia.org/wiki/File:RBG-LED.jpg)
