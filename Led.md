@@ -1,4 +1,6 @@
 Un led o diodo emisor de luz (LED proviene del inglés light emitting diode) es una fuente de luz constituida por un material semiconductor, es un componente electrónico de dos terminales que consta de una union P-N que permite la circulación de la corriente eléctrica a través de él en un solo sentido y emite luz cuando esta activado.  
+
+
 ##  Funcionamiento
 Un led consta de una unión de tipo P-N, esta unión esta formada por dos cristales generalmente de silicio que son intencionalmente contaminados con impurezas para así generar un aumento del numero de portadores de carga libres en un cristal (región N) y un aumento de espacios de carga en el otro (región P). Esto permite que los electrones de la región N crucen la barrera de potencial y se recombinen con los huecos de la región P. Al recombinarse los electrones una fracción de la energía se emite en forma de calor y otra fracción en forma de luz, generando así el fenómeno de electroluminiscencia.
 
